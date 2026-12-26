@@ -138,6 +138,7 @@ backtest, it's a fantasy.
   charts + screener · free tier has limits; data is delayed on some plans.
 - [Moneycontrol](https://www.moneycontrol.com/) — quotes, results, corporate
   actions · ad-heavy; verify numbers against exchange filings.
+- [MarketDeck](https://marketdeck.in/screener/) — free fundamentals screener for 2,000+ Indian listed companies, with company figures linked to the source filing · newer and less established than the others here *(added by the MarketDeck team)*.
 
 ## Backtesting & quant libraries
 
